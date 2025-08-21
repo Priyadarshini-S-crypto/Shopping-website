@@ -1,0 +1,115 @@
+
+              .one{
+                   padding:20px;
+                   margin:20px;
+                   background-color:ivory;
+                   position-left:20px;
+                   
+              }
+
+              .onetwo a{ 
+                   text-decoration:none;
+                   color: indigo;
+              }
+            
+              .one .onetwo{
+                   display: flex;
+                   color:indigo;
+                   position-right:20px;
+                   flex-wrap:wrap;
+                   flex-direction:row;
+                   float: right;
+              }
+              .onetwo a:hover{
+                   color:deeppink;
+                   cursor:pointer;
+              }
+              .two{
+                   
+                   padding:20px;
+                   margin:20px;
+                   background-color:goldenrod;
+                   color:white;
+              }
+              .two .twotwo{
+                   display: flex;
+                   flex-wrap:wrap;
+                   flex-direction: row;
+                   float: right;
+                   position-right:20px;
+                   color:black;
+               }
+                .twotwo a{ 
+                   text-decoration:none;
+                   color: black;
+              }
+               .twotwo a:hover{
+                    color:deeppink;
+                    cursor:pointer;
+               }
+              
+              .three{
+                   padding:20px;
+                   margin:20px;
+                   background-color:ivory
+              }
+              .threetwo{
+                   display: flex;
+                   flex-wrap:wrap;
+                   flex-direction: row;
+                   float: right;
+               
+              }
+              .threetwo a{ 
+                   text-decoration:none;
+                   color: indigo;
+              }
+              .threetwo a:hover{
+                   color:deeppink;
+                   cursor:pointer;
+              }
+              .threetwo h4{
+                   gap:10px;
+              }
+              .four{
+                  margin:20px;
+                  padding:20px;
+                  background-color:Goldenrod;
+                  color:black;
+               }
+               .fourone{
+                   margin:20px;
+                   padding:20px;
+                   background-color:wheat;
+                   color:maroon;
+               }
+               .five{
+                  background-color:lightcoral;
+                  display:grid;
+                  grid-template-rows:repeat(3,auto);
+                  grid-template-columns:repeat(3,30%);
+                  margin:20px;
+                  padding:20px;
+                  padding-left: 130px;
+                  gap:20px;
+               }
+               .fiveone{
+                   width: 350px;
+                   background-color:wheat;   
+               }
+               .fiveone a{
+                    text-decoration: none;
+                    color:crimson;
+                    background-color:white;
+                    cursor:pointer;
+               }
+               .fiveone a:hover{
+                     background-color:crimson;
+                     color:white;
+                     
+               }
+               .main {
+                      overflow:scroll;
+                }
+              
+       
